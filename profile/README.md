@@ -10,10 +10,21 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/dailytails/.github/main/profile/assets/calendar.webp" width="24%" alt="A month of moods and photos in Corgi’s calendar">
-  <img src="https://raw.githubusercontent.com/dailytails/.github/main/profile/assets/daily-log.webp" width="24%" alt="Log today’s mood, meals, water, and activities">
-  <img src="https://raw.githubusercontent.com/dailytails/.github/main/profile/assets/custom-log.webp" width="24%" alt="Create a custom log for treats and choose an icon">
-  <img src="https://raw.githubusercontent.com/dailytails/.github/main/profile/assets/assistant.webp" width="24%" alt="Ask the pet assistant how Corgi’s month went">
+  <img src="https://raw.githubusercontent.com/dailytails/.github/main/profile/assets/calendar.webp" width="32%" alt="A month of moods and photos in Corgi’s calendar">
+  <img src="https://raw.githubusercontent.com/dailytails/.github/main/profile/assets/daily-log.webp" width="32%" alt="Log today’s mood, meals, water, and activities">
+  <img src="https://raw.githubusercontent.com/dailytails/.github/main/profile/assets/custom-log.webp" width="32%" alt="Create a custom log for treats and choose an icon">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/dailytails/.github/main/profile/assets/assistant.webp" width="32%" alt="Ask the pet assistant how Corgi’s month went">
+  <img src="https://raw.githubusercontent.com/dailytails/.github/main/profile/assets/stats.webp" width="32%" alt="Spot patterns in meals, water intake, and walks">
+  <img src="https://raw.githubusercontent.com/dailytails/.github/main/profile/assets/reminders.webp" width="32%" alt="Set reminders for vaccines, grooming, and daily walks">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/dailytails/.github/main/profile/assets/family.webp" width="32%" alt="Share pet care with family and pet sitters">
+  <img src="https://raw.githubusercontent.com/dailytails/.github/main/profile/assets/explore.webp" width="32%" alt="Explore safe foods, pet-friendly places, and care tips">
+  <img src="https://raw.githubusercontent.com/dailytails/.github/main/profile/assets/widget.webp" width="32%" alt="View the monthly pet calendar on your home screen">
 </p>
 
 <p align="center">
